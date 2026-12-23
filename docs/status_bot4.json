@@ -11,8 +11,8 @@
     "atr_sl_mult": 1.5,
     "rr_ratio": 1.5
   },
-  "updated_at_utc": "22/12/2026 21:59:48 UTC",
-  "session_id": "20261222_195948",
+  "updated_at_utc": "23/12/2026 21:41:20 UTC",
+  "session_id": "20261223_194120",
   "status": "IDLE",
   "cash_eur": 100.0,
   "equity_eur": 100.0,
@@ -20,11 +20,83 @@
   "trades_session": 0,
   "max_trades_session": 3,
   "prices": {
-    "BTC/EUR": 44817.1,
-    "ETH/EUR": 1447.04
+    "BTC/EUR": 43911.2,
+    "ETH/EUR": 1419.67
   },
   "open_positions": [],
   "equity_curve": [
+    {
+      "time": "19:41",
+      "equity": 100.0
+    },
+    {
+      "time": "19:42",
+      "equity": 100.0
+    },
+    {
+      "time": "19:43",
+      "equity": 100.0
+    },
+    {
+      "time": "19:44",
+      "equity": 100.0
+    },
+    {
+      "time": "19:45",
+      "equity": 100.0
+    },
+    {
+      "time": "19:46",
+      "equity": 100.0
+    },
+    {
+      "time": "19:47",
+      "equity": 100.0
+    },
+    {
+      "time": "19:48",
+      "equity": 100.0
+    },
+    {
+      "time": "19:49",
+      "equity": 100.0
+    },
+    {
+      "time": "19:50",
+      "equity": 100.0
+    },
+    {
+      "time": "19:51",
+      "equity": 100.0
+    },
+    {
+      "time": "19:52",
+      "equity": 100.0
+    },
+    {
+      "time": "19:53",
+      "equity": 100.0
+    },
+    {
+      "time": "19:54",
+      "equity": 100.0
+    },
+    {
+      "time": "19:55",
+      "equity": 100.0
+    },
+    {
+      "time": "19:56",
+      "equity": 100.0
+    },
+    {
+      "time": "19:57",
+      "equity": 100.0
+    },
+    {
+      "time": "19:58",
+      "equity": 100.0
+    },
     {
       "time": "19:59",
       "equity": 100.0
@@ -58,11 +130,11 @@
       "equity": 100.0
     },
     {
-      "time": "20:08",
+      "time": "20:07",
       "equity": 100.0
     },
     {
-      "time": "20:09",
+      "time": "20:08",
       "equity": 100.0
     },
     {
@@ -242,7 +314,7 @@
       "equity": 100.0
     },
     {
-      "time": "20:55",
+      "time": "20:54",
       "equity": 100.0
     },
     {
@@ -426,79 +498,7 @@
       "equity": 100.0
     },
     {
-      "time": "21:42",
-      "equity": 100.0
-    },
-    {
-      "time": "21:43",
-      "equity": 100.0
-    },
-    {
-      "time": "21:44",
-      "equity": 100.0
-    },
-    {
-      "time": "21:45",
-      "equity": 100.0
-    },
-    {
-      "time": "21:46",
-      "equity": 100.0
-    },
-    {
-      "time": "21:47",
-      "equity": 100.0
-    },
-    {
-      "time": "21:48",
-      "equity": 100.0
-    },
-    {
-      "time": "21:49",
-      "equity": 100.0
-    },
-    {
-      "time": "21:50",
-      "equity": 100.0
-    },
-    {
-      "time": "21:51",
-      "equity": 100.0
-    },
-    {
-      "time": "21:52",
-      "equity": 100.0
-    },
-    {
-      "time": "21:53",
-      "equity": 100.0
-    },
-    {
-      "time": "21:54",
-      "equity": 100.0
-    },
-    {
-      "time": "21:55",
-      "equity": 100.0
-    },
-    {
-      "time": "21:56",
-      "equity": 100.0
-    },
-    {
-      "time": "21:57",
-      "equity": 100.0
-    },
-    {
-      "time": "21:58",
-      "equity": 100.0
-    },
-    {
-      "time": "21:59",
-      "equity": 100.0
-    },
-    {
-      "time": "21:59",
+      "time": "21:41",
       "equity": 100.0
     }
   ],
