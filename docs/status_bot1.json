@@ -11,8 +11,8 @@
     "atr_sl_mult": 1.5,
     "rr_ratio": 2.0
   },
-  "updated_at_utc": "23/12/2026 21:41:15 UTC",
-  "session_id": "20261223_194115",
+  "updated_at_utc": "24/12/2026 21:38:38 UTC",
+  "session_id": "20261224_193838",
   "status": "IDLE",
   "cash_eur": 100.0,
   "equity_eur": 100.0,
@@ -20,11 +20,23 @@
   "trades_session": 0,
   "max_trades_session": 3,
   "prices": {
-    "BTC/EUR": 43913.0,
-    "ETH/EUR": 1419.67
+    "BTC/EUR": 45258.2,
+    "ETH/EUR": 1444.34
   },
   "open_positions": [],
   "equity_curve": [
+    {
+      "time": "19:38",
+      "equity": 100.0
+    },
+    {
+      "time": "19:39",
+      "equity": 100.0
+    },
+    {
+      "time": "19:40",
+      "equity": 100.0
+    },
     {
       "time": "19:41",
       "equity": 100.0
@@ -71,10 +83,6 @@
     },
     {
       "time": "19:52",
-      "equity": 100.0
-    },
-    {
-      "time": "19:53",
       "equity": 100.0
     },
     {
@@ -151,6 +159,10 @@
     },
     {
       "time": "20:12",
+      "equity": 100.0
+    },
+    {
+      "time": "20:13",
       "equity": 100.0
     },
     {
@@ -254,10 +266,6 @@
       "equity": 100.0
     },
     {
-      "time": "20:39",
-      "equity": 100.0
-    },
-    {
       "time": "20:40",
       "equity": 100.0
     },
@@ -327,6 +335,10 @@
     },
     {
       "time": "20:57",
+      "equity": 100.0
+    },
+    {
+      "time": "20:58",
       "equity": 100.0
     },
     {
@@ -430,10 +442,6 @@
       "equity": 100.0
     },
     {
-      "time": "21:24",
-      "equity": 100.0
-    },
-    {
       "time": "21:25",
       "equity": 100.0
     },
@@ -490,15 +498,7 @@
       "equity": 100.0
     },
     {
-      "time": "21:39",
-      "equity": 100.0
-    },
-    {
-      "time": "21:40",
-      "equity": 100.0
-    },
-    {
-      "time": "21:41",
+      "time": "21:38",
       "equity": 100.0
     }
   ],
